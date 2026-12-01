@@ -1,0 +1,30 @@
+{
+  "model": "X100V",
+  "slug": "x100v",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "3.01",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "18351a9a552c06ec9c70483abca1b74ab2a29fa139f19aef244e178045323591",
+  "streams": [
+    {
+      "file": "stream_00_0x280274.bin",
+      "offsetHex": "0x280274",
+      "wordBits": 32,
+      "baseHex": "0xf21000",
+      "entryHex": "0x1150008",
+      "gzName": "stream_00_0x280274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x560274.bin",
+      "offsetHex": "0x560274",
+      "wordBits": 32,
+      "baseHex": "0x1ba0000",
+      "entryHex": "0x1baf588",
+      "gzName": "stream_01_0x560274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
